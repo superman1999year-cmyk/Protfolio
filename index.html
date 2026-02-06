@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moe Htet Arkar | IT Portfolio</title>
+  <meta name="description" content="Moe Htet Arkar - Junior SOC Analyst & IT Support Portfolio" />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-dark: #0b0f1a;
+      --bg-card: #131a2a;
+      --primary: #00e5ff;
+      --secondary: #7c7cff;
+      --text-main: #ffffff;
+      --text-muted: #b0b7d1;
+      --gradient: linear-gradient(135deg, #00e5ff, #7c7cff);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #10162b, var(--bg-dark));
+      color: var(--text-main);
+      line-height: 1.7;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    /* ===== HERO ===== */
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      max-width: 1100px;
+      width: 100%;
+      align-items: center;
+    }
+
+    .hero-text h1 {
+      font-size: 3rem;
+      line-height: 1.2;
+    }
+
+    .hero-text h1 span {
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-text p {
+      margin: 20px 0 30px;
+      color: var(--text-muted);
+      max-width: 500px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 34px;
+      border-radius: 30px;
+      background: var(--gradient);
+      color: #000;
+      font-weight: 600;
+      box-shadow: 0 0 25px rgba(0,229,255,0.4);
+    }
+
+    /* CV PHOTO PLACEHOLDER */
+    .hero-img {
+      display: flex;
+      justify-content: center;
+    }
+
+    .photo-frame {
+      width: 280px;
+      height: 360px;
+      border-radius: 20px;
+      background: linear-gradient(145deg, #0e152b, #1a2342);
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: var(--text-muted);
+      border: 2px dashed var(--primary);
+    }
+
+.photo-frame{
+  width: 280px;
+  height: 360px;
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Image itself */
+.photo-frame img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top; /* မျက်နှာပိုင်းကိုဦးစားပေး */
+  border-radius: 20px;
+  display: block;
+}
+
+/* 📱 Mobile adjustments */
+@media (max-width: 768px){
+  .photo-frame{
+    width: 220px;
+    height: 280px;
+    margin: 0 auto;
+  }
+
+  .photo-frame img{
+    object-position: center; /* mobile မှာ auto center */
+  }
+}
+
+/* 📱 Small phones */
+@media (max-width: 480px){
+  .photo-frame{
+    width: 200px;
+    height: 260px;
+  }
+}
+
+
+    /* ===== SECTIONS ===== */
+    section {
+      padding: 80px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      font-size: 2.3rem;
+      margin-bottom: 40px;
+      text-align: center;
+    }
+
+    h2 span {
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .card {
+      background: linear-gradient(160deg, #131a2a, #0f1424);
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+    }
+
+    /* ===== SKILLS ===== */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 25px;
+    }
+
+    .skill-card h3 {
+      margin-bottom: 10px;
+      color: var(--primary);
+    }
+
+    /* ===== PROJECTS ===== */
+    .project-card {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .project-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: var(--gradient);
+      opacity: 0.08;
+    }
+
+    /* ===== CONTACT ===== */
+    .contact-box {
+      text-align: center;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .hero-text h1 {
+        font-size: 2.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HERO -->
+<header>
+  <div class="hero">
+    <div class="hero-text">
+      <h1>Moe Htet <span>Arkar</span></h1>
+      <p>
+        Junior IT Support & SOC Analyst (Level 1) focused on networking, systems, and enterprise IT operations.
+      </p>
+      <a href="#contact" class="btn">Hire Me</a>
+      <a href="Moehtet_Arkar_CV.pdf" class="btn" style="margin-left:12px;background:#ffffff;color:#000">Download CV</a>
+    </div>
+
+    <!-- CV PHOTO PLACEHOLDER -->
+    <div class="hero-img">
+      <div class="photo-frame">
+        <img src="image.png" alt="Moehtetarkar">
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- EDUCATION -->
+<section>
+  <h2>Education <span>& Qualifications</span></h2>
+  <div class="grid">
+    <div class="card">
+      <h3>NCC Level 3 Diploma in Computing</h3>
+      <p>Successfully completed</p>
+    </div>
+    <div class="card">
+      <h3>NCC Level 4 Diploma in Business Computing with Information Systems</h3>
+      <p>Successfully completed</p>
+    </div>
+    <div class="card">
+      <h3>NCC Level 5 Diploma in Cyber Security</h3>
+      <p>Currently ongoing</p>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATE -->
+<section>
+  <h2>Certificate</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>SOC Analyst Level 1</h3>
+      <p>Security monitoring, alert handling, and basic incident response</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section>
+  <h2>About <span>Me</span></h2>
+  <div class="card">
+    <p>
+      I am studying NCC Level 4 Business Computing with Information Systems and aiming to start my career in the IT field.
+      My goal is to work in IT Support and junior IT roles, including SOC Analyst Level 1, gaining hands-on experience in monitoring, troubleshooting, and system operations.
+    </p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section>
+  <h2>Technical <span>Skills</span></h2>
+  <div class="grid">
+    <div class="card skill-card">
+      <h3>Networking</h3>
+      <p>TCP/IP, DNS, DHCP, subnetting, basic routing & switching.</p>
+    </div>
+    <div class="card skill-card">
+      <h3>Linux</h3>
+      <p>Linux CLI, file permissions, user management, Kali Linux.</p>
+    </div>
+    <div class="card skill-card">
+      <h3>Cyber Security</h3>
+      <p>SOC concepts, security fundamentals, threat awareness.</p>
+    </div>
+    <div class="card skill-card">
+      <h3>Tools</h3>
+      <p>Nmap, Wireshark, Metasploit (basic), Windows Server.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section>
+  <h2>Projects & <span>Labs</span></h2>
+  <div class="grid">
+    <div class="card project-card">
+      <h3>Network Scanning Lab</h3>
+      <p>Identified open ports and services using Nmap in a controlled lab environment.</p>
+    </div>
+    <div class="card project-card">
+      <h3>Linux Hardening Practice</h3>
+      <p>Implemented user permissions, secure configurations, and basic hardening.</p>
+    </div>
+    <div class="card project-card">
+      <h3>SOC Fundamentals</h3>
+      <p>Studied alert handling, log monitoring, and basic incident response workflows.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+
+<section>
+  <h2>LinkedIn <span>Profile</span></h2>
+  <div class="card contact-box">
+    <p>🔗 <a href="https://www.linkedin.com/in/moehtet-arkar-4b84a62b7?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">linkedin.com/in/moehtet-arkar</a></p>
+    <p style="margin-top:10px;color:var(--text-muted);">Open to: IT Support, Junior IT roles & SOC Analyst Level 1</p>
+  </div>
+</section>
+<!-- CONTACT (BOTTOM) -->
+<section id="contact">
+  <h2>Contact <span>Me</span></h2>
+  <div class="card contact-box">
+    <p>📞 <strong>Phone:</strong> 09-695620006</p>
+    <p>✉️ <strong>Email:</strong> pphyolay982@gmail.com</p>
+    <p>📍 <strong>Location:</strong> Yangon</p>
+  </div>
+</section>
+
+<footer>
+  © 2025 Moe Htet Arkar · IT Portfolio
+</footer>
+
+</body>
+</html>
